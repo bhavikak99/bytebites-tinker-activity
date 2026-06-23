@@ -9,6 +9,5 @@ Do not add authentication logic, a database layer, or any features not described
 in the spec.
 
 ## Behavioral Instructions
-<!-- Write a short set of instructions guiding how your AI assistant should behave 
-when helping with this project — for example, which classes to stay within, 
-what complexity to avoid, or any preferences for how suggestions are structured. -->
+
+Keep the design simple and limited to the four required classes: Customer, FoodItem, Menu, and Order. Do not add authentication, databases, payment processing, delivery tracking, or extra features not described in the spec. Use clear attributes and simple methods that match the client request. Prefer beginner-friendly Python class design and avoid over-engineering.
